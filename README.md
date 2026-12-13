@@ -114,3 +114,19 @@ It also identifies additional data requirements and business-rule clarifications
 ## 10. Disclaimer
 
 This is an educational and analytical project based on simulated data. It is not an official VELOOP business-performance report and should not be interpreted as representing actual company operations.
+
+## Final Project Deliverables
+
+The following deliverables are available in this repository:
+
+| Deliverable | File |
+|---|---|
+| Power BI Dashboard | [Open PBIX](PowerBI/VELOOP_Rewards_Analytics_Dashboard.pbix) |
+| Dashboard PDF | [View Dashboard PDF](Outputs/VELOOP_Rewards_Analytics_Dashboard.pdf) |
+| Final Project Report | [View Report](Reports/VELOOP_Final_Project_Report.md) |
+| Dashboard Documentation | [View Documentation](Dashboard_Blueprint/Dashboard_Documentation/VELOOP_Dashboard_Documentation.md) |
+| Project Presentation | [View Presentation](Presentation/VELOOP_Rewards_Data_Analytics_Project.pptx) |
+| KPI Catalogue | [View KPI Catalogue](Excel/VELOOP_KPI_Catalogue_Final.xlsx) |
+| Data Model Blueprint | [View Data Model](Data_Model/VELOOP_Data_Model_Blueprint.xlsx) |
+
+**Note:** This project uses simulated data and is intended for learning and portfolio demonstration purposes.
