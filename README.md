@@ -121,7 +121,7 @@ The following deliverables are available in this repository:
 
 ## 🌐 Live Project Dashboard
 
-**Live Website:** https://vermillion-bunny-bdbcbe.netlify.app
+**Live Website:** https://velop-rewards-analytics.netlify.app
 
 The VELOOP Rewards Data Analytics project is deployed and publicly accessible through Netlify.
 
