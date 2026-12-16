@@ -108,24 +108,31 @@ The cleaning process includes duplicate investigation, missing-value assessment,
 
 ### 5.3 Data Modelling
 
-Designed a structured analytical model containing dimension and fact tables.
-
-Important model tables include:
+Designed and implemented a relational analytical data model in Microsoft Power BI using seven tables.
 
 **Dimension Tables**
-- DimLoan / user-related analytical dimensions where applicable to the relevant model
-- DimDate
-- User and other analytical dimensions
 
-**VELOOP Analytical Fact Tables**
-- FactSessions
-- FactFeatureEvents
-- FactDailyActivity
-- FactTaskActivity
-- FactMilestones
-- Rewards and wallet-related analytical facts where supported by source data
+- `DimUser` – Contains user-level attributes such as account status, acquisition source, age, city, platform, and registration-related information.
+- `DimDate` – Provides date attributes for time-based analysis, including date, month, quarter, year, and year-month.
 
-The project also includes relationship validation and an ER diagram.
+**Fact Tables**
+
+- `FactSessions` – Contains session-level information, including device, entry point, events per session, and features used.
+- `FactFeatureEvents` – Stores feature-event information, including event date, event datetime, event ID, event name, and event value.
+- `FactDailyActivity` – Contains daily user activity measures, including active flags, activity dates, completed task counts, daily reward claims, event counts, and feature counts.
+- `FactMilestones` – Stores milestone-related information, including milestone date, milestone datetime, milestone type, milestone value, session ID, and source event.
+- `FactTaskActivity` – Contains task-level activity information, including activity ID, device, failure reason, reward status, session ID, task category, and task completion timestamp.
+
+**Data Modelling Activities**
+
+- Created user and date dimensions.
+- Connected analytical fact tables to relevant dimensions.
+- Established and reviewed table relationships.
+- Reviewed relationship cardinality and filter direction.
+- Identified relationship limitations and inactive relationships where applicable.
+- Developed DAX measures for dashboard analysis.
+
+The model supports user analytics, engagement analysis, feature performance, task activity, rewards analysis, and time-based reporting.
 
 ### 5.4 KPI Development
 
