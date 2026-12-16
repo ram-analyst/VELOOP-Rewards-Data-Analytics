@@ -119,6 +119,12 @@ This is an educational and analytical project based on simulated data. It is not
 
 The following deliverables are available in this repository:
 
+## 🌐 Live Project Dashboard
+
+**Live Website:** https://vermillion-bunny-bdbcbe.netlify.app
+
+The VELOOP Rewards Data Analytics project is deployed and publicly accessible through Netlify.
+
 | Deliverable | File |
 |---|---|
 | Power BI Dashboard | [Open PBIX](PowerBI/VELOOP_Rewards_Analytics_Dashboard.pbix) |
@@ -128,5 +134,6 @@ The following deliverables are available in this repository:
 | Project Presentation | [View Presentation](Presentation/VELOOP_Rewards_Data_Analytics_Project.pptx) |
 | KPI Catalogue | [View KPI Catalogue](Excel/VELOOP_KPI_Catalogue_Final.xlsx) |
 | Data Model Blueprint | [View Data Model](Data_Model/VELOOP_Data_Model_Blueprint.xlsx) |
+
 
 **Note:** This project uses simulated data and is intended for learning and portfolio demonstration purposes.
