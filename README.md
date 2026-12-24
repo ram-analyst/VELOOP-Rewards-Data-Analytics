@@ -5,11 +5,11 @@
 **Project:** Data Analyst Internship – Task 01  
 **Project Classification:** Simulated / Fictional Data  
 **Repository:** [VELOOP Rewards Data Analytics](https://github.com/ram-analyst/VELOOP-Rewards-Data-Analytics)  
-## 🌐 Project Website
+## 🌐 Official VELOOP Project Website
 
-Explore the professional VELOOP Rewards Analytics project website:
+**Designed and Developed by RAMU SUDA**
 
-[🚀 Visit VELOOP Project Website](https://velop-rewards-analytics.netlify.app)
+[🚀 Visit the VELOOP Professional Website](https://velop-rewards-analytics.netlify.app)
 
 ---
 
