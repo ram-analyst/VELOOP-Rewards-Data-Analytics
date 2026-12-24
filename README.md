@@ -5,7 +5,7 @@
 **Project:** Data Analyst Internship – Task 01  
 **Project Classification:** Simulated / Fictional Data  
 **Repository:** [VELOOP Rewards Data Analytics](https://github.com/ram-analyst/VELOOP-Rewards-Data-Analytics)  
-**Live Website:** [VELOOP Rewards Analytics](https://velop-rewards-analytics.netlify.app)
+**Live Website:** 
 
 ---
 
@@ -404,4 +404,4 @@ All identified data gaps and assumptions are documented to avoid unsupported bus
 
 **GitHub:** https://github.com/ram-analyst/VELOOP-Rewards-Data-Analytics
 
-**Live Website:** https://velop-rewards-analytics.netlify.app
+**Live Website:** 
